@@ -10,6 +10,7 @@
       "js": [
         "identifier.js",
         "recolor.js",
+        "voices.js",
         "content.js"
       ],
       "run_at": "document_idle"
@@ -18,7 +19,10 @@
   "web_accessible_resources": ["reference.json"],
   "browser_specific_settings": {
     "gecko": {
-      "id": "drum-recolor@songsterr.local"
+      "id": "drum-recolor@songsterr.local",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   }
 }

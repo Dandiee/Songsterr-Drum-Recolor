@@ -2,9 +2,5 @@
 full-measure-heads.html
 full-measure-raw copy.html
 
-# Orphaned settings-UI stub (references options.css/options.js that don't exist,
-# and isn't wired into manifest.json). Remove this line if you build it out.
-options.html
-
 # Generated preview artifacts
 test.preview.html
